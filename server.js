@@ -306,7 +306,7 @@ app.get('/api/export/miniproduct/download', authenticate, (req, res) => {
 
 // ============ 启动 ============
 initDB();
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
     console.log(`\n🌸 国际美妆管理后台已启动！`);
     console.log(`📍 访问地址: http://localhost:${PORT}`);
     console.log(`👤 默认账号: admin / admin123\n`);
