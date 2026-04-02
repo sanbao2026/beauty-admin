@@ -1,0 +1,270 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2a$10$QRSEZR.Pcd6B6izFJqz3muIWmwIjll9zE/QLu82L7VBbI5ZLlFXhq",
+      "role": "admin",
+      "displayName": "系统管理员",
+      "createdAt": "2026-04-02T03:48:50.734Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1775102640997,
+      "name": "海蓝之谜经典面霜",
+      "brand": "La Mer",
+      "category": "护肤品",
+      "specs": [
+        "60ml",
+        "100ml"
+      ],
+      "specData": {
+        "60ml": {
+          "price": 1999,
+          "originalPrice": 2980,
+          "stock": 30
+        },
+        "100ml": {
+          "price": 4080,
+          "originalPrice": 4280,
+          "stock": 20
+        }
+      },
+      "images": [],
+      "description": "经典奢华面霜",
+      "sales": 520,
+      "createdAt": "2026-04-02T04:04:00.997Z",
+      "updatedAt": "2026-04-02T04:05:13.284Z"
+    },
+    {
+      "id": 1775102641008,
+      "name": "香奈儿山茶花润泽乳霜",
+      "brand": "Chanel",
+      "category": "护肤品",
+      "specs": [
+        "50ml"
+      ],
+      "specData": {
+        "50ml": {
+          "price": 780,
+          "originalPrice": 920,
+          "stock": 80
+        }
+      },
+      "images": [
+        "/images/products/chanel-cream.jpg"
+      ],
+      "description": "山茶花保湿面霜",
+      "sales": 380,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641009,
+      "name": "SK-II神仙水",
+      "brand": "SK-II",
+      "category": "护肤品",
+      "specs": [
+        "230ml",
+        "330ml"
+      ],
+      "specData": {
+        "230ml": {
+          "price": 1590,
+          "originalPrice": 1890,
+          "stock": 300
+        },
+        "330ml": {
+          "price": 2230,
+          "originalPrice": 2690,
+          "stock": 200
+        }
+      },
+      "images": [
+        "/images/products/sk2-toner.jpg"
+      ],
+      "description": "护肤精华水",
+      "sales": 3000,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641010,
+      "name": "迪奥真我香氛",
+      "brand": "Dior",
+      "category": "护肤品",
+      "specs": [
+        "30ml",
+        "50ml",
+        "100ml"
+      ],
+      "specData": {
+        "30ml": {
+          "price": 980,
+          "originalPrice": 1180,
+          "stock": 50
+        },
+        "50ml": {
+          "price": 1680,
+          "originalPrice": 1880,
+          "stock": 100
+        },
+        "100ml": {
+          "price": 2680,
+          "originalPrice": 2980,
+          "stock": 50
+        }
+      },
+      "images": [
+        "/images/products/dior-perfume.jpg"
+      ],
+      "description": "经典花香调香水",
+      "sales": 800,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641011,
+      "name": "雅诗兰黛小棕瓶精华",
+      "brand": "Estée Lauder",
+      "category": "护肤品",
+      "specs": [
+        "30ml",
+        "50ml",
+        "75ml"
+      ],
+      "specData": {
+        "30ml": {
+          "price": 590,
+          "originalPrice": 700,
+          "stock": 100
+        },
+        "50ml": {
+          "price": 900,
+          "originalPrice": 1050,
+          "stock": 200
+        },
+        "75ml": {
+          "price": 1180,
+          "originalPrice": 1380,
+          "stock": 80
+        }
+      },
+      "images": [
+        "/images/products/estee-serum.jpg"
+      ],
+      "description": "修护肌底精华",
+      "sales": 2500,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641012,
+      "name": "YSL反转巴黎香水",
+      "brand": "YSL",
+      "category": "护肤品",
+      "specs": [
+        "30ml",
+        "50ml",
+        "90ml"
+      ],
+      "specData": {
+        "30ml": {
+          "price": 1280,
+          "originalPrice": 1480,
+          "stock": 60
+        },
+        "50ml": {
+          "price": 1680,
+          "originalPrice": 1980,
+          "stock": 40
+        },
+        "90ml": {
+          "price": 2380,
+          "originalPrice": 2680,
+          "stock": 30
+        }
+      },
+      "images": [
+        "/images/products/ysl-perfume.jpg"
+      ],
+      "description": "恋爱香调",
+      "sales": 650,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641013,
+      "name": "兰蔻小黑瓶精华",
+      "brand": "Lancôme",
+      "category": "护肤品",
+      "specs": [
+        "30ml",
+        "50ml",
+        "75ml"
+      ],
+      "specData": {
+        "30ml": {
+          "price": 780,
+          "originalPrice": 890,
+          "stock": 150
+        },
+        "50ml": {
+          "price": 1180,
+          "originalPrice": 1380,
+          "stock": 80
+        },
+        "75ml": {
+          "price": 1580,
+          "originalPrice": 1780,
+          "stock": 50
+        }
+      },
+      "images": [
+        "/images/products/lancome-serum.jpg"
+      ],
+      "description": "修护肌底",
+      "sales": 1800,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    },
+    {
+      "id": 1775102641014,
+      "name": "倩碧黄油润肤乳",
+      "brand": "Clinique",
+      "category": "护肤品",
+      "specs": [
+        "50ml",
+        "125ml",
+        "200ml"
+      ],
+      "specData": {
+        "50ml": {
+          "price": 195,
+          "originalPrice": 230,
+          "stock": 200
+        },
+        "125ml": {
+          "price": 320,
+          "originalPrice": 380,
+          "stock": 300
+        },
+        "200ml": {
+          "price": 450,
+          "originalPrice": 520,
+          "stock": 100
+        }
+      },
+      "images": [
+        "/images/products/clinique-lotion.jpg"
+      ],
+      "description": "润肤乳",
+      "sales": 3000,
+      "createdAt": "2026-04-02T04:04:01.007Z",
+      "updatedAt": "2026-04-02T04:04:01.007Z"
+    }
+  ],
+  "orders": [],
+  "stockLog": []
+}
